@@ -8,6 +8,7 @@ A curated list of Awesome AI Tools
 - [Runway](https://runwayml.com) - Professional-grade AI video suite with advanced motion tracking, inpainting, and precise camera controls.
 - [Kling AI](https://klingai.com) - Kuaishou's video generator excelling at long-form clips up to 2 minutes with motion control.
 - [Pika](https://pika.art) - Fast and accessible AI video tool with creative stylization and quick generation times.
+- [LobbyClip](https://www.lobbyclip.com/) - Combines two photos of friends, couples or pets into hotel-lobby duo videos; free layout previews and paid MP4 generation.
 - [Luma Dream Machine](https://lumalabs.ai) - Cinematic video generator known for lifelike motion and realistic physics simulation.
 - [Google Veo](https://deepmind.google/technologies/veo) - DeepMind's video model featuring native audio synthesis including dialogue and sound effects.
 - [Hailuo AI](https://hailuoai.video) - Versatile video platform by MiniMax with text-to-speech, image generation, and voice cloning.
